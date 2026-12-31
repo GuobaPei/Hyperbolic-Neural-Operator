@@ -8,7 +8,6 @@ HNO uses hyperbolic latent geometry to organize near–far interactions. Evaluat
 - [Abstract, research summary and results](https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.html): Contributions, benchmark values, comparison conditions and citation.
 - [Original paper PDF](https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf): Author-provided 59-page manuscript with figures, equations, references and appendix.
 - [Complete paper as plain text](https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.txt): Text extracted from the PDF.
-- [Complete paper as HTML](https://guobapei.github.io/Hyperbolic-Neural-Operator/fulltext.html): Extracted text with links to original PDF pages.
 - [Markdown research summary](https://guobapei.github.io/Hyperbolic-Neural-Operator/summary.md): Abstract, method overview, benchmark table and citation.
 
 ## Citation and code

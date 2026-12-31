@@ -4,7 +4,7 @@ ICML 2026 · PMLR 306
 
 Authors: Jieyuan Pei, Zhuoxuan Li, Wei Li, Haobo Zhang, Jiawei Jiang, Jianwei Zheng
 
-[Project](https://guobapei.github.io/Hyperbolic-Neural-Operator/) · [Paper PDF](https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf) · [Full text](https://guobapei.github.io/Hyperbolic-Neural-Operator/fulltext.html) · [OpenReview](https://openreview.net/forum?id=CUQwYTTNu8) · [Code](https://github.com/GuobaPei/Hyperbolic-Neural-Operator)
+[Project](https://guobapei.github.io/Hyperbolic-Neural-Operator/) · [Paper PDF](https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf) · [OpenReview](https://openreview.net/forum?id=CUQwYTTNu8) · [Code](https://github.com/GuobaPei/Hyperbolic-Neural-Operator)
 
 ## Abstract
 
