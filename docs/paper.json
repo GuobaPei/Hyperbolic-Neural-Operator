@@ -94,11 +94,6 @@
       "@type": "MediaObject",
       "encodingFormat": "application/pdf",
       "contentUrl": "https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf"
-    },
-    {
-      "@type": "MediaObject",
-      "encodingFormat": "text/plain",
-      "contentUrl": "https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.txt"
     }
   ],
   "associatedMedia": {

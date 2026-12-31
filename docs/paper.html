@@ -17,7 +17,6 @@
 <meta name="citation_pdf_url" content="https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf">
 <meta name="citation_abstract_html_url" content="https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.html">
 <link rel="alternate" type="text/markdown" href="https://guobapei.github.io/Hyperbolic-Neural-Operator/summary.md" title="Research summary">
-<link rel="alternate" type="text/plain" href="https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.txt" title="Full paper text">
 <link rel="sitemap" type="application/xml" href="https://guobapei.github.io/Hyperbolic-Neural-Operator/sitemap.xml">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -115,11 +114,6 @@
       "@type": "MediaObject",
       "encodingFormat": "application/pdf",
       "contentUrl": "https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf"
-    },
-    {
-      "@type": "MediaObject",
-      "encodingFormat": "text/plain",
-      "contentUrl": "https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.txt"
     }
   ],
   "associatedMedia": {
@@ -140,7 +134,7 @@
 <h3>Neural operators on irregular meshes</h3><p>The paper evaluates point clouds, structured meshes, regular grids, and unstructured CFD meshes. AirfRANS and ShapeNet Car provide approximately 32k-node examples. Geometry-specific implementations use patchification or summary tokens; their computational costs depend on the selected architecture and token budget.</p></section>
 <section id="results"><h2>Benchmark results</h2><p>Table 2 of the paper reports mean relative ℓ2 error; lower is better. HNO results on the six standard PDE benchmarks are averaged over three runs unless otherwise noted. Baseline values follow official reports or authors’ implementations. HNO experiments use a single NVIDIA A6000 48GB GPU. Relative reduction is (second-best error − HNO error) / second-best error, using the displayed rounded values.</p><div class="table-wrap"><table><caption>Paper Table 2: mean relative ℓ2 error</caption><thead><tr><th scope="col">Benchmark</th><th scope="col">Geometry</th><th scope="col">HNO</th><th scope="col">Second best</th><th scope="col">Relative reduction</th></tr></thead><tbody><tr><td>Elasticity</td><td>Point cloud</td><td>0.0037</td><td>0.0064</td><td>42.2%</td></tr><tr><td>Navier–Stokes</td><td>Regular grid</td><td>0.0676</td><td>0.0892</td><td>24.2%</td></tr><tr><td>Darcy</td><td>Regular grid</td><td>0.0045</td><td>0.0054</td><td>16.7%</td></tr><tr><td>Plasticity</td><td>Structured mesh</td><td>0.0009</td><td>0.0012</td><td>25.0%</td></tr><tr><td>Airfoil</td><td>Structured mesh</td><td>0.0048</td><td>0.0053</td><td>9.4%</td></tr><tr><td>Pipe</td><td>Structured mesh</td><td>0.0027</td><td>0.0042</td><td>35.7%</td></tr></tbody></table></div><p>Source: <a href="assets/paper.pdf#page=7">paper Table 2</a>. The abstract uses “up to 40%”; the rounded Elasticity entries in Table 2 give 42.2%.</p></section>
 <section id="efficiency"><h2>Darcy efficiency and comparison conditions</h2><p>Table 3 reports a Darcy configuration with 0.82M parameters, 0.227 GB VRAM, 0.73 h training time and 4.47 ms per batch inference time. Baselines in Table 3 use their official configurations and are not parameter-matched to HNO. Appendix J.1 / Table 12 provides a separate parameter-matched microbenchmark. These timing and memory values belong to the stated Darcy experiments.</p><p><a href="assets/paper.pdf#page=8">Table 3</a> · <a href="assets/paper.pdf#page=36">Appendix J.1 and Table 12</a></p></section>
-<section id="resources"><h2>Paper and implementation</h2><p>The PDF is the author-provided manuscript, including its appendix. The plain-text full version is extracted from that same PDF; the PDF retains the original equations, figures and table layout.</p><ul><li><a href="assets/paper.pdf">Complete paper PDF</a></li><li><a href="paper.txt">Download plain-text full paper</a></li><li><a href="summary.md">Download Markdown research summary</a></li><li><a href="https://github.com/GuobaPei/Hyperbolic-Neural-Operator">Official code and quick start</a></li></ul></section>
+<section id="resources"><h2>Paper and implementation</h2><p>The PDF is the author-provided manuscript, including its appendix.</p><ul><li><a href="assets/paper.pdf">Complete paper PDF</a></li><li><a href="summary.md">Download Markdown research summary</a></li><li><a href="https://github.com/GuobaPei/Hyperbolic-Neural-Operator">Official code and quick start</a></li></ul></section>
 <section id="citation"><h2>Citation</h2><p>Jieyuan Pei, Zhuoxuan Li, Wei Li, Haobo Zhang, Jiawei Jiang, Jianwei Zheng. Hyperbolic Neural Operator. Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 2026.</p><pre class="citation-pre">@inproceedings{hno2026,
   title     = {Hyperbolic Neural Operator},
   author    = {Pei, Jieyuan and Li, Zhuoxuan and Li, Wei and Zhang, Haobo and Jiang, Jiawei and Zheng, Jianwei},
@@ -151,4 +145,4 @@
   year      = {2026},
   url       = {https://icml.cc/virtual/2026/poster/65554}
 }
-</pre><a href="citation.bib">Download BibTeX</a></section></main><footer class="reading-footer"><a href="citation.bib">BibTeX</a><a href="summary.md">Markdown summary</a><a href="paper.txt">Full paper text</a><a href="llms.txt">Resource index</a><a href="https://openreview.net/forum?id=CUQwYTTNu8">OpenReview</a></footer></body></html>
+</pre><a href="citation.bib">Download BibTeX</a></section></main><footer class="reading-footer"><a href="citation.bib">BibTeX</a><a href="summary.md">Markdown summary</a><a href="llms.txt">Resource index</a><a href="https://openreview.net/forum?id=CUQwYTTNu8">OpenReview</a></footer></body></html>

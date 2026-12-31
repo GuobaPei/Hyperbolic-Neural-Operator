@@ -105,7 +105,7 @@ Datasets, checkpoints, logs, and generated caches are not included.
 ## 📚 Paper and research resources
 
 - [Abstract and benchmark results](https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.html)
-- [Full paper PDF](https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf) · [Plain text](https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.txt)
+- [Full paper PDF](https://guobapei.github.io/Hyperbolic-Neural-Operator/assets/paper.pdf)
 - [Markdown research summary](https://guobapei.github.io/Hyperbolic-Neural-Operator/summary.md) · [BibTeX](https://guobapei.github.io/Hyperbolic-Neural-Operator/citation.bib) · [Structured metadata](https://guobapei.github.io/Hyperbolic-Neural-Operator/paper.json)
 
 <details>
